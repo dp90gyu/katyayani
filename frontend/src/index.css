@@ -1,0 +1,21 @@
+:root{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,system-ui,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:900px;margin:20px auto;padding:18px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.card{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(16,24,40,0.05);}
+input{padding:8px 10px;margin:6px 6px 6px 0;border:1px solid #ddd;border-radius:6px}
+button{padding:8px 10px;border-radius:6px;border:0;background:var(--accent);color:white;cursor:pointer}
+button.secondary{background:#6b7280}
+.task-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0}
+.status-pending{color:#b45309}
+.status-completed{color:#059669}
+.filters button{margin-right:6px}
+.small{font-size:13px;color:var(--muted)}
+.error{color:#b91c1c}
+.success{color:#065f46}
