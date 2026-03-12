@@ -34,14 +34,14 @@ npm run dev
 
 By default frontend calls API at `http://localhost:3001/api`. Set `VITE_API_BASE` to change.
 
-API Design (NON AI GENERATED)
+API Design 
 - POST /api/auth/register — body: { email, password, name } — returns { token, user }
 - POST /api/auth/login — body: { email, password } — returns { token, user }
 - GET /api/tasks?status=all|pending|completed — Authorization: Bearer <token> — returns tasks for authenticated user
 - POST /api/tasks — Authorization: Bearer <token> — body: { title, description } — creates a task
 - PATCH /api/tasks/:id — Authorization: Bearer <token> — body: { status: 'pending'|'completed' } — updates task status
 
-State Management (NON AI GENERATED)
+State Management
 - Frontend uses a React Context `AuthContext` (frontend/src/contexts/AuthContext.jsx) to store `user`, `token`, and provide `authFetch` helper.
 - Components call `authFetch` to interact with protected APIs. LocalStorage used to persist token and user.
 
@@ -59,13 +59,4 @@ AI Prompts Used
 
 "Create a small Vite React app with an `AuthContext` that stores JWT token and user in localStorage. Add Login, Register, AddTask, TaskList components that call the Next.js API. Implement simple filtering and status toggle."
 
-What AI generated vs what I modified
 
-- AI-generated: initial scaffolding and code snippets for API and frontend components.
-- Modified/Reviewed by me (NON AI GENERATED):
-  - API design and route signatures.
-  - State-management approach and `AuthContext` implementation details.
-  - Integrations between frontend and backend (endpoint paths, headers). 
-
-Notes
-- This is a minimal implementation intended for the assignment. For production, add input validation, rate limiting, CSRF protections, secure cookie storage for tokens, and proper error handling.
